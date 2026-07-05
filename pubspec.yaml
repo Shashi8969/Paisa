@@ -1,0 +1,77 @@
+name: paisa
+description: Personal payment & ledger manager — free alternative to KhataBook
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Firebase ───────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+  firebase_storage: ^12.3.2
+  google_sign_in: ^6.2.2
+
+  # ── State management ──────────────────────────────────
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # ── Navigation ────────────────────────────────────────
+  go_router: ^14.3.0
+
+  # ── Contacts & media ──────────────────────────────────
+  flutter_contacts: ^1.1.9+2
+  image_picker: ^1.1.2
+  permission_handler: ^11.3.1
+
+  # ── UI helpers ────────────────────────────────────────
+  fl_chart: ^0.69.0
+  cached_network_image: ^3.4.1
+  flutter_animate: ^4.5.0
+  gap: ^3.0.1
+
+  # ── Local storage / cache ─────────────────────────────
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+
+  # ── Utils ─────────────────────────────────────────────
+  intl: ^0.19.0
+  share_plus: ^10.0.2
+  url_launcher: ^6.3.0
+  local_auth: ^2.3.0
+  uuid: ^4.4.2
+
+  # ── PDF export ────────────────────────────────────────
+  pdf: ^3.11.1
+  printing: ^5.13.1
+  path_provider: ^2.1.4
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  riverpod_generator: ^2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Sora-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Sora-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Sora-Bold.ttf
+          weight: 700

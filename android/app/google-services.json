@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "819358847710",
+    "firebase_url": "https://paisa-payment-management-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "paisa-payment-management",
+    "storage_bucket": "paisa-payment-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819358847710:android:a4ecb28015ed8f4c7d684f",
+        "android_client_info": {
+          "package_name": "com.authexam.paisa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "819358847710-0upharlapco8um0vs1u3kmmph68hhomk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbo7Lyn33bQvoMGEPMeOCl4JlFZtvW7jU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "819358847710-0upharlapco8um0vs1u3kmmph68hhomk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
